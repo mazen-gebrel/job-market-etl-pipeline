@@ -1,51 +1,51 @@
 title,company,location,published_date,requires_python,requires_sql,requires_aws,requires_azure,requires_spark,requires_tableau
-"Director, Advanced Analytics",CookUnity,USA,2026-12-05T12:47:04+00:00,False,False,False,False,False,False
-Azure Data Engineer,Lingaro,Mexico,2026-12-05T11:44:29+00:00,False,False,False,True,True,False
-Azure Data Architect,Lingaro,Poland,2026-12-05T11:44:12+00:00,True,True,False,True,False,False
-Lead Data Engineer (SC),Aker Systems,UK,2026-12-05T10:36:33+00:00,True,True,True,False,False,False
-Lead Data Engineer (Active SC clearance),Aker Systems,UK,2026-12-05T10:36:31+00:00,True,True,True,False,True,False
-Lead Data Engineer,Aker Systems,UK,2026-12-05T10:36:04+00:00,True,True,True,False,True,False
-Lead Data Analyst,Aker Systems,UK,2026-12-05T10:35:59+00:00,False,True,False,False,False,False
-Brazilian Subject Matter Expert in Home & Garden,Welo Global,Brazil,2026-12-05T03:11:59+00:00,False,False,False,False,False,False
-"Brazilian Subject Matter Expert in Games, Puzzles & Play",Welo Global,Brazil,2026-12-05T03:11:57+00:00,False,False,False,False,False,False
-AI Trainers Network - Swahili,Welo Global,Anywhere,2026-12-05T03:11:27+00:00,False,False,False,False,False,False
-AI Trainers Network - Somali,Welo Global,Anywhere,2026-12-05T03:11:25+00:00,False,False,False,False,False,False
-AI Trainers Network - Romanian,Welo Global,Anywhere,2026-12-05T03:11:23+00:00,False,False,False,False,False,False
-AI Trainers Network - Irish,Welo Global,Anywhere,2026-12-05T03:11:16+00:00,False,False,False,False,False,False
-Federal Enterprise Solution Architect,Collibra,USA,2026-12-05T03:10:00+00:00,True,False,True,True,True,False
-Principal Data Architect,Caylent,Brazil,2026-12-05T03:07:49+00:00,True,False,True,False,True,False
-Audio Recording Project - Cantonese (Hong Kong),Welo Global,Hong Kong,2026-12-05T03:07:20+00:00,False,False,False,False,False,False
-AI Data Annotator - French (Canada),Welo Global,Canada,2026-12-05T03:07:02+00:00,False,False,False,False,False,False
-AI Trainers Network - English (Unites States),Welo Global,USA,2026-12-05T03:06:56+00:00,False,False,False,False,False,False
-AI Trainers Network - English (Canada),Welo Global,Canada,2026-12-05T03:06:48+00:00,False,False,False,False,False,False
-AI Research Engineer,dscout,USA,2026-12-05T03:06:42+00:00,True,False,False,False,False,False
-R&D Engineer,Ultralytics,"Spain,  USA",2026-12-04T15:40:29+00:00,True,False,False,False,False,False
-"Director - Data Strategy, Enterprise Reporting and Implementation",CrossCountry Consulting,USA,2026-12-04T05:35:35+00:00,False,False,True,True,False,True
-"Sr. Analyst, Product & Marketing",hims &#038; hers,USA,2026-12-04T05:31:31+00:00,True,True,False,False,False,True
-Lead Engineer - AI Agent Voice Experience,Cresta,USA,2026-12-04T03:30:01+00:00,False,False,False,False,False,False
-AI Trainers Network - Vietnamese,Welo Global,Anywhere,2026-12-04T03:29:50+00:00,False,False,False,False,False,False
-AI Trainers Network - Uzbek,Welo Global,Anywhere,2026-12-04T03:29:48+00:00,False,False,False,False,False,False
-AI Trainers Network - Ukrainian,Welo Global,Anywhere,2026-12-04T03:29:46+00:00,False,False,False,False,False,False
-AI Trainers Network - Twi,Welo Global,Anywhere,2026-12-04T03:29:44+00:00,False,False,False,False,False,False
-AI Trainers Network - Turkish,Welo Global,Anywhere,2026-12-04T03:29:42+00:00,False,False,False,False,False,False
-AI Trainers Network - Thai,Welo Global,Anywhere,2026-12-04T03:29:40+00:00,False,False,False,False,False,False
-AI Trainers Network - Tagalog,Welo Global,Anywhere,2026-12-04T03:29:38+00:00,False,False,False,False,False,False
-AI Trainers Network - Swedish,Welo Global,Anywhere,2026-12-04T03:29:36+00:00,False,False,False,False,False,False
-AI Trainers Network - Welsh,Welo Global,Anywhere,2026-12-04T03:29:23+00:00,False,False,False,False,False,False
-AI Trainers Network - Maori,Welo Global,Anywhere,2026-12-04T03:29:21+00:00,False,False,False,False,False,False
-AI Trainers Network - Malay,Welo Global,Anywhere,2026-12-04T03:29:19+00:00,False,False,False,False,False,False
-AI Trainers Network - Lithuanian,Welo Global,Anywhere,2026-12-04T03:29:17+00:00,False,False,False,False,False,False
-AI Trainers Network - Slovenian,Welo Global,Anywhere,2026-12-04T03:29:10+00:00,False,False,False,False,False,False
-AI Trainers Network - Slovak,Welo Global,Anywhere,2026-12-04T03:29:08+00:00,False,False,False,False,False,False
-AI Trainers Network - Serbian,Welo Global,Anywhere,2026-12-04T03:29:06+00:00,False,False,False,False,False,False
-AI Trainers Network - Portuguese,Welo Global,Anywhere,2026-12-04T03:29:04+00:00,False,False,False,False,False,False
-AI Trainers Network - Polish,Welo Global,Anywhere,2026-12-04T03:29:02+00:00,False,False,False,False,False,False
-AI Trainers Network - Persian,Welo Global,Anywhere,2026-12-04T03:29:00+00:00,False,False,False,False,False,False
-AI Trainers Network - Norwegian,Welo Global,Anywhere,2026-12-04T03:28:59+00:00,False,False,False,False,False,False
-AI Trainers Network - Mongolian,Welo Global,Anywhere,2026-12-04T03:28:57+00:00,False,False,False,False,False,False
-AI Trainers Network - Southeast Asia Talent Hub (Ex-Singapore Residents),Welo Global,Anywhere,2026-12-04T03:28:48+00:00,False,False,False,False,False,False
-AI Trainers Network - Latvian,Welo Global,Anywhere,2026-12-04T03:28:22+00:00,False,False,False,False,False,False
-AI Trainers Network - Lao,Welo Global,Anywhere,2026-12-04T03:28:20+00:00,False,False,False,False,False,False
-AI Trainers Network - Kyrgyz,Welo Global,Anywhere,2026-12-04T03:28:19+00:00,False,False,False,False,False,False
-AI Trainers Network - Italian,Welo Global,Anywhere,2026-12-04T03:28:17+00:00,False,False,False,False,False,False
-AI Trainers Network - Hebrew,Welo Global,Anywhere,2026-12-04T03:28:09+00:00,False,False,False,False,False,False
+Applied Researcher - Quantitative Finance,Prime Intellect,"UK,  USA",2026-12-12T18:35:22+00:00,True,False,False,False,False,False
+Applied Researcher - Robotics,Prime Intellect,"UK,  USA",2026-12-12T18:34:53+00:00,True,False,False,False,False,False
+Applied Researcher - Sovereign AI,Prime Intellect,"UK,  USA",2026-12-12T18:34:44+00:00,True,False,False,False,False,False
+"Senior Analyst, Pricing and Business Analytics",Hungryroot,USA,2026-12-12T18:30:17+00:00,True,True,False,False,False,False
+"Senior Manager, Subscription Analytics",iFIT,USA,2026-12-12T11:58:36+00:00,True,True,False,False,False,True
+"Senior Manager, Product Analytics (Growth)",iFIT,USA,2026-12-12T11:58:16+00:00,True,True,False,False,False,True
+"Senior Data Integration Engineer (US, Remote)",Eleos Health,USA,2026-12-12T11:58:11+00:00,True,True,True,True,False,False
+Principal Machine Learning Engineer,iFIT,USA,2026-12-12T11:58:08+00:00,False,False,False,False,False,False
+"Director, Digital Analytics, Experimentation, & Automation",iFIT,USA,2026-12-12T11:57:30+00:00,False,False,False,False,False,False
+Senior Data Engineer,Clasp,USA,2026-12-12T09:31:28+00:00,False,False,False,False,False,False
+Applied Scientist,Upstart,"Canada,  USA",2026-12-12T09:31:07+00:00,True,True,False,False,True,False
+Senior AWS Data Engineer - freelance,Lingaro,Poland,2026-12-12T09:25:19+00:00,True,False,True,True,False,False
+SAP Data & Analytics Developer,Lingaro,Poland,2026-12-12T09:25:17+00:00,False,False,False,True,False,False
+GCP Data Engineer - freelance,Lingaro,Poland,2026-12-12T09:24:38+00:00,True,True,False,True,True,True
+GCP Data Engineer,Lingaro,Poland,2026-12-12T09:24:05+00:00,True,True,False,True,True,True
+GCP Data Architect - freelance,Lingaro,Poland,2026-12-12T09:24:03+00:00,True,True,False,True,True,True
+Fullstack Senior Data Scientist,Lingaro,Poland,2026-12-12T09:24:01+00:00,True,False,True,True,True,False
+Lead Solutions Architect - Generative AI (EMEA Emerging DNB),Databricks,Sweden,2026-12-12T05:40:41+00:00,True,False,True,True,True,False
+"Forward Deployed Engineer, Applied ML and Data",Hopper,USA,2026-12-12T05:37:01+00:00,False,False,False,False,False,False
+"Forward Deployed AI Engineer, Travel Intelligence",Hopper,USA,2026-12-12T05:35:01+00:00,True,True,False,False,False,False
+Data Engineer (Tableau),Particle41,Argentina,2026-12-12T03:48:45+00:00,True,True,True,True,True,True
+Marketing & GTM Data Analyst,Deepgram,USA,2026-12-12T03:48:40+00:00,True,True,False,False,False,False
+"Research Engineer, Post-Training",Deepgram,USA,2026-12-12T03:48:07+00:00,True,False,False,False,False,False
+"Research Staff, Applied Voice AI",Deepgram,USA,2026-12-12T03:48:02+00:00,True,False,False,False,False,False
+AI Engineer,Particle41,USA,2026-12-12T03:46:21+00:00,True,False,False,False,False,False
+"Manager, Commercial Insights and Strategy",Doximity,USA,2026-12-12T03:46:18+00:00,True,True,False,False,False,False
+Senior Data Scientist - Personalization & Predictions,Bloomreach,"Czechia,  Slovakia",2026-12-12T03:45:37+00:00,True,True,False,False,False,False
+Senior Data Analyst,Tremendous,"LATAM,  Canada,  USA",2026-12-12T03:44:39+00:00,True,True,False,False,False,True
+Fullstack Data Scientist - freelancer,Lingaro,Poland,2026-12-11T12:37:50+00:00,True,False,True,True,True,False
+Staff Machine Learning Engineer,Babylist,Canada,2026-12-11T09:38:53+00:00,True,False,True,False,False,False
+Senior Machine Learning Engineer,Zencastr,USA,2026-12-11T08:18:50+00:00,True,True,True,False,False,False
+Forecasting & Trend Analytics Director,SmithRx,USA,2026-12-11T04:19:20+00:00,False,False,False,False,False,False
+"Director of Research, Text-to-Speech",Deepgram,USA,2026-12-11T03:23:26+00:00,False,False,False,False,False,False
+Applied Scientist,Quilter,USA,2026-12-11T03:23:14+00:00,True,False,False,False,False,False
+"Machine Learning Engineer, TTS",Cantina Labs,"Europe,  USA",2026-12-11T03:23:07+00:00,False,False,False,False,False,False
+"Research Scientist, Real-Time Video Generation",Cantina Labs,"Europe,  USA",2026-12-11T03:22:53+00:00,False,False,False,False,False,False
+"Machine Learning Engineer, Voice Conversion",Cantina Labs,"Europe,  USA",2026-12-11T03:22:50+00:00,False,False,False,False,False,False
+Project Lyra Danish Culture Expert,Welo Global,"Denmark,  Finland,  Germany,  Netherlands,  Norway,  Sweden",2026-12-11T03:22:48+00:00,False,False,False,False,False,False
+"Machine Learning Engineer, Core Evaluations",Cantina Labs,"Europe,  USA",2026-12-11T03:22:24+00:00,False,False,False,False,False,False
+"Manager, Strategy & Analytics",Beyond Finance,USA,2026-12-11T03:22:02+00:00,True,True,False,False,False,True
+Operations Analyst,QuinStreet,USA,2026-12-10T11:45:26+00:00,False,True,False,False,False,True
+Staff Analytics Engineer,Pleo,"Denmark,  Portugal,  Spain,  UK",2026-12-10T11:45:19+00:00,True,True,False,False,False,False
+"Sr. Data Scientist, Business Analytics",Thumbtack,USA,2026-12-10T10:10:56+00:00,True,True,False,False,False,False
+Applied Researcher - Scientific AI,Prime Intellect,"Germany,  UK,  USA",2026-12-10T04:54:32+00:00,True,False,False,False,False,False
+Applied Researcher - Continual Learning,Prime Intellect,"UK,  USA",2026-12-10T04:54:01+00:00,True,False,False,False,False,False
+Applied Researcher - Forward-Deployed RL,Prime Intellect,"UK,  USA",2026-12-10T04:53:56+00:00,True,False,False,False,False,False
+Applied Researcher - Agentic RL,Prime Intellect,"UK,  USA",2026-12-10T04:53:42+00:00,True,False,False,False,False,False
+Senior Risk Intelligence Analyst,Signifyd,USA,2026-12-10T04:46:08+00:00,True,True,False,False,False,True
+Data Scientist II (Soccer),Teamworks,"UK,  USA",2026-12-10T03:12:02+00:00,True,True,True,False,False,False
+LLM Applied Data Scientist (RAG/ NLP),Binance,"Hong Kong,  Singapore",2026-12-10T03:11:57+00:00,True,False,False,False,False,False
