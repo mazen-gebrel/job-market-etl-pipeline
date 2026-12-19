@@ -1,51 +1,51 @@
 title,company,location,published_date,requires_python,requires_sql,requires_aws,requires_azure,requires_spark,requires_tableau
-Applied Researcher - Quantitative Finance,Prime Intellect,"UK,  USA",2026-12-12T18:35:22+00:00,True,False,False,False,False,False
-Applied Researcher - Robotics,Prime Intellect,"UK,  USA",2026-12-12T18:34:53+00:00,True,False,False,False,False,False
-Applied Researcher - Sovereign AI,Prime Intellect,"UK,  USA",2026-12-12T18:34:44+00:00,True,False,False,False,False,False
-"Senior Analyst, Pricing and Business Analytics",Hungryroot,USA,2026-12-12T18:30:17+00:00,True,True,False,False,False,False
-"Senior Manager, Subscription Analytics",iFIT,USA,2026-12-12T11:58:36+00:00,True,True,False,False,False,True
-"Senior Manager, Product Analytics (Growth)",iFIT,USA,2026-12-12T11:58:16+00:00,True,True,False,False,False,True
-"Senior Data Integration Engineer (US, Remote)",Eleos Health,USA,2026-12-12T11:58:11+00:00,True,True,True,True,False,False
-Principal Machine Learning Engineer,iFIT,USA,2026-12-12T11:58:08+00:00,False,False,False,False,False,False
-"Director, Digital Analytics, Experimentation, & Automation",iFIT,USA,2026-12-12T11:57:30+00:00,False,False,False,False,False,False
-Senior Data Engineer,Clasp,USA,2026-12-12T09:31:28+00:00,False,False,False,False,False,False
-Applied Scientist,Upstart,"Canada,  USA",2026-12-12T09:31:07+00:00,True,True,False,False,True,False
-Senior AWS Data Engineer - freelance,Lingaro,Poland,2026-12-12T09:25:19+00:00,True,False,True,True,False,False
-SAP Data & Analytics Developer,Lingaro,Poland,2026-12-12T09:25:17+00:00,False,False,False,True,False,False
-GCP Data Engineer - freelance,Lingaro,Poland,2026-12-12T09:24:38+00:00,True,True,False,True,True,True
-GCP Data Engineer,Lingaro,Poland,2026-12-12T09:24:05+00:00,True,True,False,True,True,True
-GCP Data Architect - freelance,Lingaro,Poland,2026-12-12T09:24:03+00:00,True,True,False,True,True,True
-Fullstack Senior Data Scientist,Lingaro,Poland,2026-12-12T09:24:01+00:00,True,False,True,True,True,False
-Lead Solutions Architect - Generative AI (EMEA Emerging DNB),Databricks,Sweden,2026-12-12T05:40:41+00:00,True,False,True,True,True,False
-"Forward Deployed Engineer, Applied ML and Data",Hopper,USA,2026-12-12T05:37:01+00:00,False,False,False,False,False,False
-"Forward Deployed AI Engineer, Travel Intelligence",Hopper,USA,2026-12-12T05:35:01+00:00,True,True,False,False,False,False
-Data Engineer (Tableau),Particle41,Argentina,2026-12-12T03:48:45+00:00,True,True,True,True,True,True
-Marketing & GTM Data Analyst,Deepgram,USA,2026-12-12T03:48:40+00:00,True,True,False,False,False,False
-"Research Engineer, Post-Training",Deepgram,USA,2026-12-12T03:48:07+00:00,True,False,False,False,False,False
-"Research Staff, Applied Voice AI",Deepgram,USA,2026-12-12T03:48:02+00:00,True,False,False,False,False,False
-AI Engineer,Particle41,USA,2026-12-12T03:46:21+00:00,True,False,False,False,False,False
-"Manager, Commercial Insights and Strategy",Doximity,USA,2026-12-12T03:46:18+00:00,True,True,False,False,False,False
-Senior Data Scientist - Personalization & Predictions,Bloomreach,"Czechia,  Slovakia",2026-12-12T03:45:37+00:00,True,True,False,False,False,False
-Senior Data Analyst,Tremendous,"LATAM,  Canada,  USA",2026-12-12T03:44:39+00:00,True,True,False,False,False,True
-Fullstack Data Scientist - freelancer,Lingaro,Poland,2026-12-11T12:37:50+00:00,True,False,True,True,True,False
-Staff Machine Learning Engineer,Babylist,Canada,2026-12-11T09:38:53+00:00,True,False,True,False,False,False
-Senior Machine Learning Engineer,Zencastr,USA,2026-12-11T08:18:50+00:00,True,True,True,False,False,False
-Forecasting & Trend Analytics Director,SmithRx,USA,2026-12-11T04:19:20+00:00,False,False,False,False,False,False
-"Director of Research, Text-to-Speech",Deepgram,USA,2026-12-11T03:23:26+00:00,False,False,False,False,False,False
-Applied Scientist,Quilter,USA,2026-12-11T03:23:14+00:00,True,False,False,False,False,False
-"Machine Learning Engineer, TTS",Cantina Labs,"Europe,  USA",2026-12-11T03:23:07+00:00,False,False,False,False,False,False
-"Research Scientist, Real-Time Video Generation",Cantina Labs,"Europe,  USA",2026-12-11T03:22:53+00:00,False,False,False,False,False,False
-"Machine Learning Engineer, Voice Conversion",Cantina Labs,"Europe,  USA",2026-12-11T03:22:50+00:00,False,False,False,False,False,False
-Project Lyra Danish Culture Expert,Welo Global,"Denmark,  Finland,  Germany,  Netherlands,  Norway,  Sweden",2026-12-11T03:22:48+00:00,False,False,False,False,False,False
-"Machine Learning Engineer, Core Evaluations",Cantina Labs,"Europe,  USA",2026-12-11T03:22:24+00:00,False,False,False,False,False,False
-"Manager, Strategy & Analytics",Beyond Finance,USA,2026-12-11T03:22:02+00:00,True,True,False,False,False,True
-Operations Analyst,QuinStreet,USA,2026-12-10T11:45:26+00:00,False,True,False,False,False,True
-Staff Analytics Engineer,Pleo,"Denmark,  Portugal,  Spain,  UK",2026-12-10T11:45:19+00:00,True,True,False,False,False,False
-"Sr. Data Scientist, Business Analytics",Thumbtack,USA,2026-12-10T10:10:56+00:00,True,True,False,False,False,False
-Applied Researcher - Scientific AI,Prime Intellect,"Germany,  UK,  USA",2026-12-10T04:54:32+00:00,True,False,False,False,False,False
-Applied Researcher - Continual Learning,Prime Intellect,"UK,  USA",2026-12-10T04:54:01+00:00,True,False,False,False,False,False
-Applied Researcher - Forward-Deployed RL,Prime Intellect,"UK,  USA",2026-12-10T04:53:56+00:00,True,False,False,False,False,False
-Applied Researcher - Agentic RL,Prime Intellect,"UK,  USA",2026-12-10T04:53:42+00:00,True,False,False,False,False,False
-Senior Risk Intelligence Analyst,Signifyd,USA,2026-12-10T04:46:08+00:00,True,True,False,False,False,True
-Data Scientist II (Soccer),Teamworks,"UK,  USA",2026-12-10T03:12:02+00:00,True,True,True,False,False,False
-LLM Applied Data Scientist (RAG/ NLP),Binance,"Hong Kong,  Singapore",2026-12-10T03:11:57+00:00,True,False,False,False,False,False
+"Data Scientist, Corporate",YipitData,USA,2026-12-19T05:37:00+00:00,True,True,False,False,False,False
+AI Researcher,Hume AI,USA,2026-12-19T02:50:01+00:00,True,False,False,False,False,False
+Sr. AI/ML Engineer (MXC),AlertMedia,Mexico,2026-12-19T02:48:39+00:00,True,False,False,False,False,False
+Risk Analyst,Flex,USA,2026-12-19T02:48:09+00:00,True,True,False,False,False,False
+"Sr. Manager, Data Science",hims &#038; hers,UK,2026-12-19T02:48:01+00:00,True,True,False,False,False,False
+"Senior Data Scientist, Full Stack (Brazil)",TRM Labs,Brazil,2026-12-19T02:47:42+00:00,True,True,False,False,True,False
+Senior Data Engineer,Keebo,USA,2026-12-18T16:24:12+00:00,True,True,False,False,False,False
+"Staff Machine Learning Engineer, Pricing and Customization",Hopper,UK,2026-12-18T12:41:07+00:00,True,True,False,False,False,False
+"Full Stack Data Analyst - GTM (USA Only, 100% Remote)",Close,USA,2026-12-18T12:24:56+00:00,False,True,False,False,False,False
+"Lead, Applied Data Scientist",Civis Analytics,USA,2026-12-18T12:23:00+00:00,True,True,False,False,False,True
+Principal Data Analyst,Tendo,USA,2026-12-18T08:21:27+00:00,True,True,True,True,False,True
+Lead Adobe Experience Platform (AEP) Architect,Qualified Digital,USA,2026-12-18T07:25:06+00:00,True,True,False,False,False,False
+Senior Data Analyst,Welo Global,Mexico,2026-12-18T02:31:26+00:00,True,True,False,False,False,True
+Senior AI Engineer,Inato,France,2026-12-18T02:30:46+00:00,True,False,False,False,False,False
+Data Science Extern,BetterHelp,USA,2026-12-18T02:30:16+00:00,False,True,False,False,False,False
+"Data Scientist II, Marketing",Thumbtack,USA,2026-12-18T02:29:34+00:00,True,True,False,False,False,False
+"Data Director, EU",Monzo,"Spain,  UK",2026-12-18T02:29:23+00:00,False,False,False,False,False,False
+"Data Scientist, Product Analytics",Meta,USA,2026-12-18T02:28:06+00:00,True,True,False,False,False,False
+"Data Engineer, Product Analytics",Meta,USA,2026-12-18T02:28:04+00:00,True,True,False,False,False,False
+CX Insights Analyst,Instructure,Mexico,2026-12-17T14:00:16+00:00,False,True,False,False,False,True
+Senior Strategy and Insights Analyst - B2B SaaS,Rithum,UK,2026-12-17T13:52:16+00:00,False,True,False,False,False,True
+Data Engineer,Elevenlabs,"Bulgaria,  France,  Hungary,  Italy,  Netherlands,  Poland,  Spain,  UK",2026-12-17T13:52:14+00:00,True,True,False,False,False,False
+"Senior Data Analyst, RevOps (GTM)","Keyfactor, Inc.",USA,2026-12-17T11:46:16+00:00,False,False,False,False,False,False
+Brazilian Subject Matter Expert in Sports,Welo Global,Brazil,2026-12-17T11:40:40+00:00,False,False,False,False,False,False
+"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",Grafana Labs,UK,2026-12-17T11:06:06+00:00,True,False,False,False,False,False
+"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",Grafana Labs,Sweden,2026-12-17T11:06:00+00:00,True,False,False,False,False,False
+Artemis AI Data Rater - Japanese,Welo Global,"Philippines,  Thailand,  Vietnam",2026-12-17T11:05:57+00:00,False,False,False,False,False,False
+"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",Grafana Labs,Spain,2026-12-17T11:05:54+00:00,True,False,False,False,False,False
+"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",Grafana Labs,Ireland,2026-12-17T11:05:51+00:00,True,False,False,False,False,False
+"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",Grafana Labs,Germany,2026-12-17T11:05:06+00:00,True,False,False,False,False,False
+Data Science Manager - GTM,Mercury,"Canada,  USA",2026-12-17T10:16:40+00:00,True,True,False,False,False,False
+Applied AI Data Scientist (Brazil),AE Studio,Brazil,2026-12-17T02:44:16+00:00,True,False,False,False,False,False
+"Analytics Lead, Full Stack",Affirm,UK,2026-12-17T02:41:52+00:00,True,True,False,False,False,False
+Video Collection (LATAM) - Freelance AI Trainer Project,Invisible Technologies,LATAM,2026-12-17T02:40:55+00:00,False,False,False,False,False,False
+Ontologist [gn] | Actian Ontology Lab APAG,Actian,Australia,2026-12-16T10:43:55+00:00,True,False,False,False,False,False
+Data Platform & Product Analytics Engineer,Animoca Brands Limited,Hong Kong,2026-12-16T09:38:59+00:00,True,True,True,False,False,False
+Energy Market Analyst (Support),Energy Exemplar,USA,2026-12-16T06:40:39+00:00,False,False,False,False,False,False
+Business Intelligence Analytics Engineer,Carrot,USA,2026-12-16T02:59:30+00:00,False,True,False,False,False,True
+"Staff Data Scientist, Pricing",Airalo,"Austria,  Bulgaria,  Czechia,  Denmark,  Estonia,  Finland,  France,  Germany,  Greece,  Hungary,  Italy,  Lithuania,  Norway,  Poland,  Portugal,  Romania,  Serbia,  Spain,  Sweden,  UK",2026-12-16T02:58:25+00:00,True,True,False,False,False,False
+"Senior Data Analyst, Marketing Measurement",Airalo,"Germany,  Spain,  UK",2026-12-16T02:58:21+00:00,True,True,False,False,False,False
+"Director, Client Analytics Partnerships",StackAdapt,USA,2026-12-16T02:57:26+00:00,False,False,False,False,False,False
+Lead Energy Market Analyst,Energy Exemplar,"Germany,  UK",2026-12-15T13:41:14+00:00,False,False,False,False,False,False
+Senior Fullstack Data Analyst (Commercial Analytics),Pleo,"Denmark,  Portugal,  Spain,  UK",2026-12-15T13:40:06+00:00,True,True,False,False,False,False
+"Sr Analyst, AI Analytics",hims &#038; hers,USA,2026-12-15T13:23:28+00:00,True,True,False,False,False,True
+Research Scientist Intern,Whiterabbit.ai,USA,2026-12-15T13:20:40+00:00,True,False,False,False,False,False
+Azure Data Architect - freelance,Lingaro,Poland,2026-12-15T09:12:37+00:00,True,True,False,True,False,False
+Ontologist [gn] | Actian Ontology Lab,Actian,Europe,2026-12-15T09:11:59+00:00,True,False,False,False,False,False
+"Staff Data Engineer, Analytics",Afresh,USA,2026-12-15T04:29:20+00:00,False,True,False,False,False,False
+Data Analyst,Tillster,USA,2026-12-15T03:24:32+00:00,True,True,True,False,False,False
+"Senior Data Scientist, Hardware Quality",ŌURA,USA,2026-12-15T03:24:09+00:00,True,True,True,False,False,False
