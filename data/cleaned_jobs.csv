@@ -1,51 +1,51 @@
 title,company,location,published_date,requires_python,requires_sql,requires_aws,requires_azure,requires_spark,requires_tableau
-"Data Scientist, Corporate",YipitData,USA,2026-12-19T05:37:00+00:00,True,True,False,False,False,False
-AI Researcher,Hume AI,USA,2026-12-19T02:50:01+00:00,True,False,False,False,False,False
-Sr. AI/ML Engineer (MXC),AlertMedia,Mexico,2026-12-19T02:48:39+00:00,True,False,False,False,False,False
-Risk Analyst,Flex,USA,2026-12-19T02:48:09+00:00,True,True,False,False,False,False
-"Sr. Manager, Data Science",hims &#038; hers,UK,2026-12-19T02:48:01+00:00,True,True,False,False,False,False
-"Senior Data Scientist, Full Stack (Brazil)",TRM Labs,Brazil,2026-12-19T02:47:42+00:00,True,True,False,False,True,False
-Senior Data Engineer,Keebo,USA,2026-12-18T16:24:12+00:00,True,True,False,False,False,False
-"Staff Machine Learning Engineer, Pricing and Customization",Hopper,UK,2026-12-18T12:41:07+00:00,True,True,False,False,False,False
-"Full Stack Data Analyst - GTM (USA Only, 100% Remote)",Close,USA,2026-12-18T12:24:56+00:00,False,True,False,False,False,False
-"Lead, Applied Data Scientist",Civis Analytics,USA,2026-12-18T12:23:00+00:00,True,True,False,False,False,True
-Principal Data Analyst,Tendo,USA,2026-12-18T08:21:27+00:00,True,True,True,True,False,True
-Lead Adobe Experience Platform (AEP) Architect,Qualified Digital,USA,2026-12-18T07:25:06+00:00,True,True,False,False,False,False
-Senior Data Analyst,Welo Global,Mexico,2026-12-18T02:31:26+00:00,True,True,False,False,False,True
-Senior AI Engineer,Inato,France,2026-12-18T02:30:46+00:00,True,False,False,False,False,False
-Data Science Extern,BetterHelp,USA,2026-12-18T02:30:16+00:00,False,True,False,False,False,False
-"Data Scientist II, Marketing",Thumbtack,USA,2026-12-18T02:29:34+00:00,True,True,False,False,False,False
-"Data Director, EU",Monzo,"Spain,  UK",2026-12-18T02:29:23+00:00,False,False,False,False,False,False
-"Data Scientist, Product Analytics",Meta,USA,2026-12-18T02:28:06+00:00,True,True,False,False,False,False
-"Data Engineer, Product Analytics",Meta,USA,2026-12-18T02:28:04+00:00,True,True,False,False,False,False
-CX Insights Analyst,Instructure,Mexico,2026-12-17T14:00:16+00:00,False,True,False,False,False,True
-Senior Strategy and Insights Analyst - B2B SaaS,Rithum,UK,2026-12-17T13:52:16+00:00,False,True,False,False,False,True
-Data Engineer,Elevenlabs,"Bulgaria,  France,  Hungary,  Italy,  Netherlands,  Poland,  Spain,  UK",2026-12-17T13:52:14+00:00,True,True,False,False,False,False
-"Senior Data Analyst, RevOps (GTM)","Keyfactor, Inc.",USA,2026-12-17T11:46:16+00:00,False,False,False,False,False,False
-Brazilian Subject Matter Expert in Sports,Welo Global,Brazil,2026-12-17T11:40:40+00:00,False,False,False,False,False,False
-"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",Grafana Labs,UK,2026-12-17T11:06:06+00:00,True,False,False,False,False,False
-"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",Grafana Labs,Sweden,2026-12-17T11:06:00+00:00,True,False,False,False,False,False
-Artemis AI Data Rater - Japanese,Welo Global,"Philippines,  Thailand,  Vietnam",2026-12-17T11:05:57+00:00,False,False,False,False,False,False
-"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",Grafana Labs,Spain,2026-12-17T11:05:54+00:00,True,False,False,False,False,False
-"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",Grafana Labs,Ireland,2026-12-17T11:05:51+00:00,True,False,False,False,False,False
-"Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",Grafana Labs,Germany,2026-12-17T11:05:06+00:00,True,False,False,False,False,False
-Data Science Manager - GTM,Mercury,"Canada,  USA",2026-12-17T10:16:40+00:00,True,True,False,False,False,False
-Applied AI Data Scientist (Brazil),AE Studio,Brazil,2026-12-17T02:44:16+00:00,True,False,False,False,False,False
-"Analytics Lead, Full Stack",Affirm,UK,2026-12-17T02:41:52+00:00,True,True,False,False,False,False
-Video Collection (LATAM) - Freelance AI Trainer Project,Invisible Technologies,LATAM,2026-12-17T02:40:55+00:00,False,False,False,False,False,False
-Ontologist [gn] | Actian Ontology Lab APAG,Actian,Australia,2026-12-16T10:43:55+00:00,True,False,False,False,False,False
-Data Platform & Product Analytics Engineer,Animoca Brands Limited,Hong Kong,2026-12-16T09:38:59+00:00,True,True,True,False,False,False
-Energy Market Analyst (Support),Energy Exemplar,USA,2026-12-16T06:40:39+00:00,False,False,False,False,False,False
-Business Intelligence Analytics Engineer,Carrot,USA,2026-12-16T02:59:30+00:00,False,True,False,False,False,True
-"Staff Data Scientist, Pricing",Airalo,"Austria,  Bulgaria,  Czechia,  Denmark,  Estonia,  Finland,  France,  Germany,  Greece,  Hungary,  Italy,  Lithuania,  Norway,  Poland,  Portugal,  Romania,  Serbia,  Spain,  Sweden,  UK",2026-12-16T02:58:25+00:00,True,True,False,False,False,False
-"Senior Data Analyst, Marketing Measurement",Airalo,"Germany,  Spain,  UK",2026-12-16T02:58:21+00:00,True,True,False,False,False,False
-"Director, Client Analytics Partnerships",StackAdapt,USA,2026-12-16T02:57:26+00:00,False,False,False,False,False,False
-Lead Energy Market Analyst,Energy Exemplar,"Germany,  UK",2026-12-15T13:41:14+00:00,False,False,False,False,False,False
-Senior Fullstack Data Analyst (Commercial Analytics),Pleo,"Denmark,  Portugal,  Spain,  UK",2026-12-15T13:40:06+00:00,True,True,False,False,False,False
-"Sr Analyst, AI Analytics",hims &#038; hers,USA,2026-12-15T13:23:28+00:00,True,True,False,False,False,True
-Research Scientist Intern,Whiterabbit.ai,USA,2026-12-15T13:20:40+00:00,True,False,False,False,False,False
-Azure Data Architect - freelance,Lingaro,Poland,2026-12-15T09:12:37+00:00,True,True,False,True,False,False
-Ontologist [gn] | Actian Ontology Lab,Actian,Europe,2026-12-15T09:11:59+00:00,True,False,False,False,False,False
-"Staff Data Engineer, Analytics",Afresh,USA,2026-12-15T04:29:20+00:00,False,True,False,False,False,False
-Data Analyst,Tillster,USA,2026-12-15T03:24:32+00:00,True,True,True,False,False,False
-"Senior Data Scientist, Hardware Quality",ŌURA,USA,2026-12-15T03:24:09+00:00,True,True,True,False,False,False
+Senior Product Analyst / Data Scientist,Nebius,Europe,2026-12-26T11:31:10+00:00,True,True,False,False,False,False
+Senior Data Engineer,Nebius,"Europe,  Israel",2026-12-26T11:31:06+00:00,True,True,False,False,False,False
+Senior Product Analyst - Tiki Solitaire Tripeaks,Scopely,Canada,2026-12-26T10:26:10+00:00,False,True,False,False,False,False
+Data Engineering Intern,Wurl,"Canada,  USA",2026-12-26T10:26:06+00:00,True,True,True,False,False,False
+Project Beid - Korean E-commerce Product Matching Annotator,Welo Global,"Australia,  Canada,  China,  USA",2026-12-26T04:23:05+00:00,False,False,False,False,False,False
+Sr Data Platform Engineer,Dataiku,"France,  Spain,  UK",2026-12-26T01:30:23+00:00,True,True,False,True,False,False
+Senior Analytics Specialist,Qventus,LATAM,2026-12-26T01:21:41+00:00,False,True,False,False,False,False
+"Senior User Acquisition Analyst, iFIT App",iFIT,USA,2026-12-26T00:21:46+00:00,True,True,False,False,False,True
+Data Analyst,MKS2 Technologies,USA,2026-12-25T22:20:59+00:00,False,True,False,False,False,False
+Staff Data Scientist,Paddle,"Ireland,  Portugal,  UK",2026-12-25T20:21:40+00:00,True,True,False,False,False,False
+Director of Data Science,Paddle,"Ireland,  Portugal,  UK",2026-12-25T20:21:08+00:00,True,True,False,False,False,False
+Lead Product Analyst,Tala,Mexico,2026-12-25T10:11:43+00:00,False,True,False,False,False,False
+Business Analyst - Workforce Development Software,Career Team,USA,2026-12-25T09:11:26+00:00,False,False,False,False,False,False
+Staff Data Engineer,BetterHelp,USA,2026-12-25T09:11:24+00:00,True,True,True,False,False,True
+"Senior Manager, Statistical Programming","Immunome, Inc.",USA,2026-12-25T07:11:57+00:00,False,False,False,False,False,False
+Senior Data Engineer,Nearform,Poland,2026-12-25T05:17:18+00:00,True,True,True,True,True,False
+Catalog Engineer,MKS2 Technologies,USA,2026-12-25T04:15:20+00:00,True,True,False,False,False,False
+AI/ML Data Scientist,MKS2 Technologies,USA,2026-12-25T04:12:40+00:00,True,True,False,False,False,False
+Senior Data Engineer,Socure,USA,2026-12-25T02:11:21+00:00,True,True,True,False,True,False
+Senior Solutions Analyst - Performance,StackAdapt,UK,2026-12-25T00:12:35+00:00,True,True,False,False,False,False
+Senior Health Informatics Data Analyst,Wellth,USA,2026-12-24T23:13:00+00:00,True,True,False,False,False,True
+Applied Scientist Intern,Upstart,USA,2026-12-24T21:11:02+00:00,True,True,False,False,True,False
+"Research Staff, Voice AI Foundations",Deepgram,USA,2026-12-24T16:10:42+00:00,True,False,False,False,False,False
+Senior Data Analyst,ShopFully,Italy,2026-12-24T13:10:54+00:00,True,True,False,False,True,True
+Data-driven Digital Consultant (mid to senior level) - UK,Laminar Projects,UK,2026-12-24T12:10:57+00:00,True,True,False,True,False,False
+AI Scientist,Proxima,"Switzerland,  USA",2026-12-24T06:05:46+00:00,False,False,False,False,False,False
+Computational Biologist,Proxima,"Switzerland,  USA",2026-12-24T06:05:41+00:00,True,False,False,False,False,False
+Senior Analytics Manager,Scopely,USA,2026-12-23T22:47:46+00:00,False,True,False,False,False,True
+Ontologist [gn] | Actian Ontology Lab USA,Actian,USA,2026-12-23T21:41:51+00:00,True,False,False,False,False,False
+Senior Research Scientist,CodePath,USA,2026-12-23T21:41:46+00:00,True,False,False,False,False,False
+"Manager, Customer Analytics (Sales & Marketing)",Jobber,Canada,2026-12-23T18:31:44+00:00,True,True,False,False,False,True
+"Director, Data & Analytics",iFIT,USA,2026-12-23T17:31:20+00:00,False,False,False,False,False,True
+206840 - Data Architect-Snr,Orion Innovation,Anywhere,2026-12-23T17:31:14+00:00,False,True,False,True,True,False
+Research Engineer / Scientist - Reinforcement Learning,Prime Intellect,USA,2026-12-23T16:26:53+00:00,True,False,False,False,False,False
+"Senior Product Analyst, Digital Measurement",Rush Street Interactive,"Canada,  USA",2026-12-23T13:08:47+00:00,False,True,False,False,False,False
+"Machine Learning Engineer, PhD Intern",Instacart,USA,2026-12-23T12:06:49+00:00,True,False,False,False,False,False
+Senior Sales Operations Analyst,Panopto,USA,2026-12-23T05:50:08+00:00,False,True,False,False,False,True
+Proposals Pricing Analyst,SmithRx,USA,2026-12-23T03:09:11+00:00,False,True,False,False,False,True
+Senior Data Engineer,SmithRx,USA,2026-12-23T03:09:02+00:00,True,True,False,False,True,False
+"Senior Data Engineer, Ads Data (AI Native)",Life360,"Canada,  USA",2026-12-23T03:03:55+00:00,True,True,True,False,True,True
+Data Analytics & Revenue Reporting Specialist,LevelUp,Philippines,2026-12-23T03:03:52+00:00,False,True,False,False,False,False
+"Senior Machine Learning Engineer, Fulfillment",Instacart,Canada,2026-12-23T02:55:18+00:00,True,True,False,False,True,False
+Customer Insights Data Analyst (Permanent work from home),Lightspeed Commerce,Philippines,2026-12-23T02:53:48+00:00,False,True,False,False,False,False
+Measurement Science Manager II,Instacart,Canada,2026-12-23T02:52:17+00:00,True,True,False,False,False,True
+Measurement Science Manager,Instacart,Canada,2026-12-23T02:52:04+00:00,True,True,False,False,False,True
+Solutions Consultant II,Hudl,Brazil,2026-12-23T02:49:21+00:00,True,True,False,False,False,True
+Insights Manager,Instacart,Canada,2026-12-23T02:48:38+00:00,False,True,False,False,False,True
+"Insights Lead, Instacart Business",Instacart,Canada,2026-12-23T02:46:41+00:00,False,True,False,False,False,True
+Staff Machine Learning Engineer,webAI,USA,2026-12-22T11:16:12+00:00,True,False,True,True,True,False
+Sales Business Analyst,Cision,"Bulgaria,  Hungary",2026-12-22T07:25:36+00:00,False,False,False,False,False,False
